@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolha seu perfil - Zyron</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <style>
+        .profile-main {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at 10% 10%, #2a0a0a, #060606 45%, #040404 100%);
+        }
+        .profile-title {
+            color: #fff;
+            font-size: 3rem;
+            font-weight: 600;
+            margin-bottom: 48px;
+            text-align: center;
+        }
+        .profiles {
+            display: flex;
+            gap: 48px;
+            justify-content: center;
+        }
+        .profile {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .profile:hover {
+            transform: scale(1.08);
+        }
+        .profile-avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 16px;
+            object-fit: cover;
+            background: #222;
+            margin-bottom: 18px;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.5);
+            border: 3px solid transparent;
+            transition: border 0.2s;
+        }
+        .profile:hover .profile-avatar {
+            border: 3px solid #e50914;
+        }
+        .profile span {
+            color: #ccc;
+            font-size: 1.25rem;
+            font-weight: 500;
+            margin-top: 2px;
+            letter-spacing: 0.5px;
+        }
+        @media (max-width: 800px) {
+            .profiles { gap: 18px; }
+            .profile-avatar { width: 100px; height: 100px; }
+            .profile-title { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <main class="profile-main">
+        <h2 class="profile-title">Quem está assistindo?</h2>
+        <div class="profiles">
+            <div class="profile">
+                <img src="https://imgur.com/fqMMsNc.jpg" alt="Zynder" class="profile-avatar">
+                <span>Zynder</span>
+            </div>
+            <div class="profile">
+                <img src="https://i.imgur.com/4fiX8Uy.jpg" alt="Braida" class="profile-avatar">
+                <span>Braida</span>
+            </div>
+            <div class="profile">
+                <img src="https://i.imgur.com/sU6ncow.jpg" alt="Lucca" class="profile-avatar">
+                <span>Lucca</span>
+            </div>
+        </div>
+    </main>
+    <script src="scripts/script.js"></script>
+</body>
+</html>
